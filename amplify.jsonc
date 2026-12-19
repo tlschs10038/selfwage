@@ -1,0 +1,19 @@
+// Selfwage — AWS Amplify (Gen 3) app configuration.
+// Deploy with:  aws amplifygen3 deploy            (preview)
+//               aws amplifygen3 deploy --env production
+//
+// Selfwage is a zero-dependency static web app: there is no npm install and no
+// build step. Amplify serves ./public directly from its global CDN on the
+// Basic plan ($0/month, no overage billing).
+{
+  "name": "selfwage",
+  "deploy": {
+    "install": "echo \"selfwage: static site, no dependencies to install\"",
+    "build": "echo \"selfwage: static site, nothing to build\"",
+    "output_directory": "public"
+  },
+  "env": {
+    "preview": {},
+    "production": {}
+  }
+}

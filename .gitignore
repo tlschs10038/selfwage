@@ -1,0 +1,8 @@
+# Amplify build output and local state (never commit these)
+.amplify/
+amplify.local.json
+.secrets/
+.env
+.env.*
+node_modules/
+.DS_Store

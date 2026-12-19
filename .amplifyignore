@@ -1,0 +1,8 @@
+# Files in this repo that do not need to be uploaded to an Amplify deployment.
+tests/
+docs/
+qa/
+*.md
+.gitignore
+.amplifyignore
+LICENSE
